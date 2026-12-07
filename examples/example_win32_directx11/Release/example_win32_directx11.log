@@ -1,0 +1,966 @@
+﻿  imgui.cpp
+  imgui_draw.cpp
+  imgui_edited.cpp
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0xca that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0xe9 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0x19c that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0x5bcd that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0x5bf7 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0x5da9 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0x5dae that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0x5e64 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0x5eb0 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1,1): warning C4828: The file contains a character starting at offset 0x5ef0 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Documents\SDK\Include\dxgitype.h(12,1): warning C4005: 'DXGI_STATUS_OCCLUDED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56592): message : see previous definition of 'DXGI_STATUS_OCCLUDED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(13,1): warning C4005: 'DXGI_STATUS_CLIPPED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56601): message : see previous definition of 'DXGI_STATUS_CLIPPED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(14,1): warning C4005: 'DXGI_STATUS_NO_REDIRECTION': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56610): message : see previous definition of 'DXGI_STATUS_NO_REDIRECTION'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(15,1): warning C4005: 'DXGI_STATUS_NO_DESKTOP_ACCESS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56619): message : see previous definition of 'DXGI_STATUS_NO_DESKTOP_ACCESS'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(16,1): warning C4005: 'DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56628): message : see previous definition of 'DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(17,1): warning C4005: 'DXGI_STATUS_MODE_CHANGED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56637): message : see previous definition of 'DXGI_STATUS_MODE_CHANGED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(18,1): warning C4005: 'DXGI_STATUS_MODE_CHANGE_IN_PROGRESS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56646): message : see previous definition of 'DXGI_STATUS_MODE_CHANGE_IN_PROGRESS'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(21,1): warning C4005: 'DXGI_ERROR_INVALID_CALL': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56661): message : see previous definition of 'DXGI_ERROR_INVALID_CALL'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(22,1): warning C4005: 'DXGI_ERROR_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56670): message : see previous definition of 'DXGI_ERROR_NOT_FOUND'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(23,1): warning C4005: 'DXGI_ERROR_MORE_DATA': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56679): message : see previous definition of 'DXGI_ERROR_MORE_DATA'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(24,1): warning C4005: 'DXGI_ERROR_UNSUPPORTED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56688): message : see previous definition of 'DXGI_ERROR_UNSUPPORTED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(25,1): warning C4005: 'DXGI_ERROR_DEVICE_REMOVED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56697): message : see previous definition of 'DXGI_ERROR_DEVICE_REMOVED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(26,1): warning C4005: 'DXGI_ERROR_DEVICE_HUNG': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56706): message : see previous definition of 'DXGI_ERROR_DEVICE_HUNG'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(27,1): warning C4005: 'DXGI_ERROR_DEVICE_RESET': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56716): message : see previous definition of 'DXGI_ERROR_DEVICE_RESET'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(28,1): warning C4005: 'DXGI_ERROR_WAS_STILL_DRAWING': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56725): message : see previous definition of 'DXGI_ERROR_WAS_STILL_DRAWING'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(29,1): warning C4005: 'DXGI_ERROR_FRAME_STATISTICS_DISJOINT': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56735): message : see previous definition of 'DXGI_ERROR_FRAME_STATISTICS_DISJOINT'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(30,1): warning C4005: 'DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56744): message : see previous definition of 'DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(31,1): warning C4005: 'DXGI_ERROR_DRIVER_INTERNAL_ERROR': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56754): message : see previous definition of 'DXGI_ERROR_DRIVER_INTERNAL_ERROR'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(32,1): warning C4005: 'DXGI_ERROR_NONEXCLUSIVE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56763): message : see previous definition of 'DXGI_ERROR_NONEXCLUSIVE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(33,1): warning C4005: 'DXGI_ERROR_NOT_CURRENTLY_AVAILABLE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56772): message : see previous definition of 'DXGI_ERROR_NOT_CURRENTLY_AVAILABLE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(34,1): warning C4005: 'DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56782): message : see previous definition of 'DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(35,1): warning C4005: 'DXGI_ERROR_REMOTE_OUTOFMEMORY': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56791): message : see previous definition of 'DXGI_ERROR_REMOTE_OUTOFMEMORY'
+C:\Users\--\Documents\SDK\Include\d3d11.h(917,1): warning C4005: 'D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57069): message : see previous definition of 'D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d11.h(918,1): warning C4005: 'D3D11_ERROR_FILE_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57078): message : see previous definition of 'D3D11_ERROR_FILE_NOT_FOUND'
+C:\Users\--\Documents\SDK\Include\d3d11.h(919,1): warning C4005: 'D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57088): message : see previous definition of 'D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d11.h(920,1): warning C4005: 'D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57097): message : see previous definition of 'D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD'
+C:\Users\--\Documents\SDK\Include\d3d10.h(608,1): warning C4005: 'D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57045): message : see previous definition of 'D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d10.h(609,1): warning C4005: 'D3D10_ERROR_FILE_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57054): message : see previous definition of 'D3D10_ERROR_FILE_NOT_FOUND'
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(6,69): warning C4100: 'enabled': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(6,42): warning C4100: 'id': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(60,27): warning C4189: 'style': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(90,27): warning C4189: 'style': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(355,142): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(363,140): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(597,27): warning C4189: 'style': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(633,117): warning C4100: 'value': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(633,105): warning C4100: 'mode': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(633,95): warning C4100: 'key': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(633,75): warning C4100: 'hint': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(633,33): warning C4100: 'popup_box': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(739,24): warning C4189: 'state': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(730,27): warning C4189: 'style': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(765,24): warning C4189: 'state': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(757,27): warning C4189: 'style': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(784,49): warning C4100: 'col': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(902,56): warning C4459: declaration of 'picker_flags' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.hpp(29,14): message : see declaration of 'picker_flags'
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(933,21): warning C4456: declaration of 'i' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(849,13): message : see declaration of 'i'
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(942,28): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(813,21): warning C4189: 'label_display_end': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(816,15): warning C4101: 'cursorPos': unreferenced local variable
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(817,18): warning C4101: 'color': unreferenced local variable
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(887,26): warning C4189: 'state': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1016,96): warning C4100: 'ref_col': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1230,103): warning C4100: 'size_arg': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1235,23): warning C4189: 'g': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1329,154): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1331,172): warning C4244: 'argument': conversion from 'float' to 'ImDrawFlags', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1299,88): warning C4189: 'pressed': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1317,15): warning C4101: 'p': unreferenced local variable
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1283,21): warning C4189: 'value_buf_end': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1386,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1386,31): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1400,104): warning C4100: 'flags': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1423,29): warning C4189: 'pressed': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1462,14): warning C4189: 'ret': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1481,23): warning C4189: 'g': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1779,27): warning C4189: 'style': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1893,95): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1810,319): warning C4100: 'esp_box': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1810,288): warning C4100: 'hit': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1810,253): warning C4100: 'money': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1810,224): warning C4100: 'c4': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1810,191): warning C4100: 'bomb': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1810,158): warning C4100: 'zoom': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1810,93): warning C4100: 'weapon': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1810,56): warning C4100: 'nickname': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(775,17): warning C4505: 'edited::ColorEditRestoreH': unreferenced function with internal linkage has been removed
+C:\Users\--\Desktop\Corp Oddyssea\imgui_edited.cpp(1001,17): warning C4505: 'edited::RenderArrowsForVerticalBar': unreferenced function with internal linkage has been removed
+  imgui_freetype.cpp
+C:\Users\--\Desktop\Corp Oddyssea\imgui_freetype.cpp(1,1): warning C4828: The file contains a character starting at offset 0xf69 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_freetype.cpp(1,1): warning C4828: The file contains a character starting at offset 0xf6e that is illegal in the current source character set (codepage 65001).
+  imgui_tables.cpp
+  imgui_widgets.cpp
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(282,172): warning C4244: 'argument': conversion from 'float' to 'ImDrawFlags', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(576,1): warning C4828: The file contains a character starting at offset 0x90c2 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(576,1): warning C4828: The file contains a character starting at offset 0x91a4 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(576,1): warning C4828: The file contains a character starting at offset 0x91ba that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(576,1): warning C4828: The file contains a character starting at offset 0x929d that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(723,142): warning C4244: 'argument': conversion from 'float' to 'ImDrawFlags', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(741,23): warning C4189: 'style': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(5264,15): warning C4189: 'prev_split': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\imgui_widgets.cpp(7483,15): warning C4189: 'checkmark_w': local variable is initialized but not referenced
+  imgui_impl_dx11.cpp
+C:\Users\--\Documents\SDK\Include\dxgitype.h(12,1): warning C4005: 'DXGI_STATUS_OCCLUDED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56592): message : see previous definition of 'DXGI_STATUS_OCCLUDED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(13,1): warning C4005: 'DXGI_STATUS_CLIPPED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56601): message : see previous definition of 'DXGI_STATUS_CLIPPED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(14,1): warning C4005: 'DXGI_STATUS_NO_REDIRECTION': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56610): message : see previous definition of 'DXGI_STATUS_NO_REDIRECTION'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(15,1): warning C4005: 'DXGI_STATUS_NO_DESKTOP_ACCESS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56619): message : see previous definition of 'DXGI_STATUS_NO_DESKTOP_ACCESS'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(16,1): warning C4005: 'DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56628): message : see previous definition of 'DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(17,1): warning C4005: 'DXGI_STATUS_MODE_CHANGED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56637): message : see previous definition of 'DXGI_STATUS_MODE_CHANGED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(18,1): warning C4005: 'DXGI_STATUS_MODE_CHANGE_IN_PROGRESS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56646): message : see previous definition of 'DXGI_STATUS_MODE_CHANGE_IN_PROGRESS'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(21,1): warning C4005: 'DXGI_ERROR_INVALID_CALL': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56661): message : see previous definition of 'DXGI_ERROR_INVALID_CALL'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(22,1): warning C4005: 'DXGI_ERROR_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56670): message : see previous definition of 'DXGI_ERROR_NOT_FOUND'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(23,1): warning C4005: 'DXGI_ERROR_MORE_DATA': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56679): message : see previous definition of 'DXGI_ERROR_MORE_DATA'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(24,1): warning C4005: 'DXGI_ERROR_UNSUPPORTED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56688): message : see previous definition of 'DXGI_ERROR_UNSUPPORTED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(25,1): warning C4005: 'DXGI_ERROR_DEVICE_REMOVED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56697): message : see previous definition of 'DXGI_ERROR_DEVICE_REMOVED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(26,1): warning C4005: 'DXGI_ERROR_DEVICE_HUNG': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56706): message : see previous definition of 'DXGI_ERROR_DEVICE_HUNG'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(27,1): warning C4005: 'DXGI_ERROR_DEVICE_RESET': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56716): message : see previous definition of 'DXGI_ERROR_DEVICE_RESET'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(28,1): warning C4005: 'DXGI_ERROR_WAS_STILL_DRAWING': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56725): message : see previous definition of 'DXGI_ERROR_WAS_STILL_DRAWING'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(29,1): warning C4005: 'DXGI_ERROR_FRAME_STATISTICS_DISJOINT': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56735): message : see previous definition of 'DXGI_ERROR_FRAME_STATISTICS_DISJOINT'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(30,1): warning C4005: 'DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56744): message : see previous definition of 'DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(31,1): warning C4005: 'DXGI_ERROR_DRIVER_INTERNAL_ERROR': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56754): message : see previous definition of 'DXGI_ERROR_DRIVER_INTERNAL_ERROR'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(32,1): warning C4005: 'DXGI_ERROR_NONEXCLUSIVE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56763): message : see previous definition of 'DXGI_ERROR_NONEXCLUSIVE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(33,1): warning C4005: 'DXGI_ERROR_NOT_CURRENTLY_AVAILABLE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56772): message : see previous definition of 'DXGI_ERROR_NOT_CURRENTLY_AVAILABLE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(34,1): warning C4005: 'DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56782): message : see previous definition of 'DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(35,1): warning C4005: 'DXGI_ERROR_REMOTE_OUTOFMEMORY': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56791): message : see previous definition of 'DXGI_ERROR_REMOTE_OUTOFMEMORY'
+C:\Users\--\Documents\SDK\Include\d3d11.h(917,1): warning C4005: 'D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57069): message : see previous definition of 'D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d11.h(918,1): warning C4005: 'D3D11_ERROR_FILE_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57078): message : see previous definition of 'D3D11_ERROR_FILE_NOT_FOUND'
+C:\Users\--\Documents\SDK\Include\d3d11.h(919,1): warning C4005: 'D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57088): message : see previous definition of 'D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d11.h(920,1): warning C4005: 'D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57097): message : see previous definition of 'D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD'
+C:\Users\--\Documents\SDK\Include\d3d10.h(608,1): warning C4005: 'D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57045): message : see previous definition of 'D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d10.h(609,1): warning C4005: 'D3D10_ERROR_FILE_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57054): message : see previous definition of 'D3D10_ERROR_FILE_NOT_FOUND'
+  imgui_impl_win32.cpp
+  connection_win.cpp
+  discord_register_win.cpp
+  discord_rpc.cpp
+  rpc_connection.cpp
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Discord\src\rpc_connection.cpp(1,1): warning C4828: The file contains a character starting at offset 0x108 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Discord\src\rpc_connection.cpp(1,1): warning C4828: The file contains a character starting at offset 0x1fb that is illegal in the current source character set (codepage 65001).
+  serialization.cpp
+  main.cpp
+C:\Users\--\Documents\SDK\Include\dxgitype.h(12,1): warning C4005: 'DXGI_STATUS_OCCLUDED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56592): message : see previous definition of 'DXGI_STATUS_OCCLUDED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(13,1): warning C4005: 'DXGI_STATUS_CLIPPED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56601): message : see previous definition of 'DXGI_STATUS_CLIPPED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(14,1): warning C4005: 'DXGI_STATUS_NO_REDIRECTION': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56610): message : see previous definition of 'DXGI_STATUS_NO_REDIRECTION'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(15,1): warning C4005: 'DXGI_STATUS_NO_DESKTOP_ACCESS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56619): message : see previous definition of 'DXGI_STATUS_NO_DESKTOP_ACCESS'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(16,1): warning C4005: 'DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56628): message : see previous definition of 'DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(17,1): warning C4005: 'DXGI_STATUS_MODE_CHANGED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56637): message : see previous definition of 'DXGI_STATUS_MODE_CHANGED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(18,1): warning C4005: 'DXGI_STATUS_MODE_CHANGE_IN_PROGRESS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56646): message : see previous definition of 'DXGI_STATUS_MODE_CHANGE_IN_PROGRESS'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(21,1): warning C4005: 'DXGI_ERROR_INVALID_CALL': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56661): message : see previous definition of 'DXGI_ERROR_INVALID_CALL'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(22,1): warning C4005: 'DXGI_ERROR_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56670): message : see previous definition of 'DXGI_ERROR_NOT_FOUND'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(23,1): warning C4005: 'DXGI_ERROR_MORE_DATA': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56679): message : see previous definition of 'DXGI_ERROR_MORE_DATA'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(24,1): warning C4005: 'DXGI_ERROR_UNSUPPORTED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56688): message : see previous definition of 'DXGI_ERROR_UNSUPPORTED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(25,1): warning C4005: 'DXGI_ERROR_DEVICE_REMOVED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56697): message : see previous definition of 'DXGI_ERROR_DEVICE_REMOVED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(26,1): warning C4005: 'DXGI_ERROR_DEVICE_HUNG': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56706): message : see previous definition of 'DXGI_ERROR_DEVICE_HUNG'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(27,1): warning C4005: 'DXGI_ERROR_DEVICE_RESET': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56716): message : see previous definition of 'DXGI_ERROR_DEVICE_RESET'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(28,1): warning C4005: 'DXGI_ERROR_WAS_STILL_DRAWING': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56725): message : see previous definition of 'DXGI_ERROR_WAS_STILL_DRAWING'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(29,1): warning C4005: 'DXGI_ERROR_FRAME_STATISTICS_DISJOINT': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56735): message : see previous definition of 'DXGI_ERROR_FRAME_STATISTICS_DISJOINT'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(30,1): warning C4005: 'DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56744): message : see previous definition of 'DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(31,1): warning C4005: 'DXGI_ERROR_DRIVER_INTERNAL_ERROR': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56754): message : see previous definition of 'DXGI_ERROR_DRIVER_INTERNAL_ERROR'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(32,1): warning C4005: 'DXGI_ERROR_NONEXCLUSIVE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56763): message : see previous definition of 'DXGI_ERROR_NONEXCLUSIVE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(33,1): warning C4005: 'DXGI_ERROR_NOT_CURRENTLY_AVAILABLE': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56772): message : see previous definition of 'DXGI_ERROR_NOT_CURRENTLY_AVAILABLE'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(34,1): warning C4005: 'DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56782): message : see previous definition of 'DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED'
+C:\Users\--\Documents\SDK\Include\dxgitype.h(35,1): warning C4005: 'DXGI_ERROR_REMOTE_OUTOFMEMORY': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(56791): message : see previous definition of 'DXGI_ERROR_REMOTE_OUTOFMEMORY'
+C:\Users\--\Documents\SDK\Include\d3d11.h(917,1): warning C4005: 'D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57069): message : see previous definition of 'D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d11.h(918,1): warning C4005: 'D3D11_ERROR_FILE_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57078): message : see previous definition of 'D3D11_ERROR_FILE_NOT_FOUND'
+C:\Users\--\Documents\SDK\Include\d3d11.h(919,1): warning C4005: 'D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57088): message : see previous definition of 'D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d11.h(920,1): warning C4005: 'D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57097): message : see previous definition of 'D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD'
+C:\Users\--\Documents\SDK\Include\d3d10.h(608,1): warning C4005: 'D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57045): message : see previous definition of 'D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS'
+C:\Users\--\Documents\SDK\Include\d3d10.h(609,1): warning C4005: 'D3D10_ERROR_FILE_NOT_FOUND': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\winerror.h(57054): message : see previous definition of 'D3D10_ERROR_FILE_NOT_FOUND'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(132,21): warning C4244: 'initializing': conversion from '_Rep' to 'float', possible loss of data
+          with
+          [
+              _Rep=__int64
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(133,20): warning C4244: 'initializing': conversion from '_Rep' to 'float', possible loss of data
+          with
+          [
+              _Rep=__int64
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(136,21): warning C4244: 'initializing': conversion from '_Rep' to 'float', possible loss of data
+          with
+          [
+              _Rep=__int64
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(137,20): warning C4244: 'initializing': conversion from '_Rep' to 'float', possible loss of data
+          with
+          [
+              _Rep=__int64
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(148,20): warning C4244: 'initializing': conversion from '_Rep' to 'float', possible loss of data
+          with
+          [
+              _Rep=__int64
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(149,19): warning C4244: 'initializing': conversion from '_Rep' to 'float', possible loss of data
+          with
+          [
+              _Rep=__int64
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(231,21): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(280,19): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(281,12): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(282,20): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(283,21): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(427,19): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(436,17): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(440,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(748,20): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(750,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(780,76): warning C4100: 'color': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(835,68): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(853,51): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(855,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(856,31): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(857,24): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(859,37): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(898,52): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(900,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(903,38): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(892,8): warning C4189: 'main_color': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(941,51): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(943,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(944,31): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(945,29): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(947,37): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(997,52): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(999,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(1002,38): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(1041,52): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(1043,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(1046,38): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(1035,8): warning C4189: 'main_color': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(1096,30): warning C4100: 'username': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(1108,31): warning C4100: 'password': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\stb_imageR.h(2226,33): warning C4244: 'argument': conversion from 'int' to 'short', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\stb_imageR.h(2285,37): warning C4244: 'argument': conversion from 'int' to 'short', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\stb_imageR.h(3445,56): warning C4244: '=': conversion from 'int' to 'unsigned char', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(109,32): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(136,23): warning C4244: 'argument': conversion from 'int' to 'GLboolean', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(136,20): warning C4244: 'argument': conversion from 'int' to 'GLboolean', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(136,17): warning C4244: 'argument': conversion from 'int' to 'GLboolean', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(188,15): warning C4189: 'rotatedY': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(187,15): warning C4189: 'rotatedX': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(221,15): warning C4189: 'rotatedY': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(220,15): warning C4189: 'rotatedX': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(256,15): warning C4189: 'rotatedY': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(255,15): warning C4189: 'rotatedX': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(290,15): warning C4189: 'rotatedY': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(289,15): warning C4189: 'rotatedX': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(324,15): warning C4189: 'rotatedY': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(323,15): warning C4189: 'rotatedX': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(338,32): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(340,32): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(341,32): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(342,32): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(347,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(348,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(349,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(358,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(359,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(360,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(369,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(370,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(371,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(380,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(381,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(382,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(391,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(392,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(393,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(438,11): warning C4189: 'rotationZ_line': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(428,11): warning C4189: 'height_line': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(808,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(809,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(857,48): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(865,19): warning C4459: declaration of 'scale' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(113,14): message : see declaration of 'scale'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(865,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(871,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(872,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(885,47): warning C4244: '=': conversion from 'double' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=float
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(886,47): warning C4244: '=': conversion from 'double' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=float
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(909,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(912,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(937,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(940,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1006,27): warning C4459: declaration of 'width' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(75,14): message : see declaration of 'width'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1006,38): warning C4459: declaration of 'height' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(77,14): message : see declaration of 'height'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1076,26): warning C4459: declaration of 'ErrorChamsZ' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(58,8): message : see declaration of 'ErrorChamsZ'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1200,15): warning C4189: 'swirl': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1253,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1255,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1256,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1257,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1295,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1297,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1298,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1299,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1339,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1341,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1342,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1343,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1381,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1383,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1384,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1385,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1412,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1414,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1415,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1416,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1490,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1492,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1493,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1494,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1532,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1533,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1534,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1573,35): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1574,39): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1575,39): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1588,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1590,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1591,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1592,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1802,28): warning C4459: declaration of 'lineWidthM' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(110,14): message : see declaration of 'lineWidthM'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1817,27): warning C4456: declaration of 'time' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1801,16): message : see declaration of 'time'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1819,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1820,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1821,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1854,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1856,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1857,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1858,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1893,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1895,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1896,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1897,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1934,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1936,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1937,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1938,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1627,17): warning C4189: 'x': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1801,16): warning C4189: 'time': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2045,30): warning C4459: declaration of 'ErrorChamsZ' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(58,8): message : see declaration of 'ErrorChamsZ'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2104,30): warning C4459: declaration of 'ErrorChamsZ' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(58,8): message : see declaration of 'ErrorChamsZ'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2187,30): warning C4459: declaration of 'ErrorChamsZ' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(58,8): message : see declaration of 'ErrorChamsZ'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2248,30): warning C4459: declaration of 'ErrorChamsZ' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(58,8): message : see declaration of 'ErrorChamsZ'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2275,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2277,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2278,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2279,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2339,30): warning C4459: declaration of 'ErrorChamsZ' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(58,8): message : see declaration of 'ErrorChamsZ'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2375,37): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2376,37): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2410,30): warning C4459: declaration of 'ErrorChamsZ' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(58,8): message : see declaration of 'ErrorChamsZ'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2455,36): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2456,53): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2457,49): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2461,36): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2462,40): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2463,40): warning C4244: '=': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=unsigned char
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2470,30): warning C4459: declaration of 'ErrorChamsZ' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(58,8): message : see declaration of 'ErrorChamsZ'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2497,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2499,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2500,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2501,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(1967,99): warning C4100: 'chamsDesc': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2566,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2567,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2568,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2588,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2589,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2590,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2618,27): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2620,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2621,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2622,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\WinDivert\DivertWin.h(31,21): warning C4459: declaration of 'name' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\KeyauthApp.h(3,13): message : see declaration of 'name'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x4d6 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x5e5 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x631 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x650 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x8df that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x8fe that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0xb1b that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0xdb2 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0xf15 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x1068 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x106c that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x1180 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(1,1): warning C4828: The file contains a character starting at offset 0x13d0 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(149,25): warning C4459: declaration of 'handle' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(40,8): message : see declaration of 'handle'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(173,27): warning C4459: declaration of 'handle' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\FakeLag.h(40,8): message : see declaration of 'handle'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\AimLag.h(1,1): warning C4828: The file contains a character starting at offset 0x285 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FakeLag\AimLag.h(1,1): warning C4828: The file contains a character starting at offset 0x2d3 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\HD-Player.h(1,1): warning C4828: The file contains a character starting at offset 0x26b that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\HD-Player.h(1,1): warning C4828: The file contains a character starting at offset 0x27a that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\HD-Player.h(1,1): warning C4828: The file contains a character starting at offset 0x283 that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\HD-Player.h(1,1): warning C4828: The file contains a character starting at offset 0x28e that is illegal in the current source character set (codepage 65001).
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\HD-Player.h(37,32): warning C4459: declaration of 'name' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\KeyauthApp.h(3,13): message : see declaration of 'name'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\HD-Player.h(33,61): warning C4100: 'lParam': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(21,1): warning C4005: '_WIN32_WINNT': macro redefinition
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\shared\sdkddkver.h(218): message : see previous definition of '_WIN32_WINNT'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(34,10): warning C4201: nonstandard extension used: nameless struct/union
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(307,13): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(308,13): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(458,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(459,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(550,10): warning C4201: nonstandard extension used: nameless struct/union
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1046,78): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1074,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1075,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1091,13): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1092,13): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1177,10): warning C4201: nonstandard extension used: nameless struct/union
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1410,37): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1442,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1443,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1444,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1445,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1446,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1447,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1517,45): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1518,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1525,68): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1526,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1533,68): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1534,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1541,68): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1542,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1568,27): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1569,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1643,21): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1651,22): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1759,41): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1827,37): warning C4459: declaration of 'matrix' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(42,6): message : see declaration of 'matrix'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1835,95): warning C4459: declaration of 'width' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(75,14): message : see declaration of 'width'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1835,95): warning C4459: declaration of 'height' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(77,14): message : see declaration of 'height'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1854,100): warning C4459: declaration of 'width' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(75,14): message : see declaration of 'width'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(1854,100): warning C4459: declaration of 'height' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(77,14): message : see declaration of 'height'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(2595,51): warning C4127: conditional expression is constant
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(2595,51): message : consider using 'if constexpr' statement instead
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(2606,51): warning C4127: conditional expression is constant
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(2606,51): message : consider using 'if constexpr' statement instead
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(2766,8): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(2824,8): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(2883,8): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3309,61): warning C4459: declaration of 'Color' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(61,8): message : see declaration of 'Color'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3797,19): warning C4189: 'wait': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3821,27): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3823,36): warning C4838: conversion from 'uintptr_t' to 'uint32_t' requires a narrowing conversion
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3823,36): warning C4244: 'initializing': conversion from 'uintptr_t' to 'uint32_t', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3823,42): warning C4838: conversion from 'uintptr_t' to 'uint32_t' requires a narrowing conversion
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3823,42): warning C4244: 'initializing': conversion from 'uintptr_t' to 'uint32_t', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3823,56): warning C4838: conversion from 'uintptr_t' to 'uint32_t' requires a narrowing conversion
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3823,56): warning C4244: 'initializing': conversion from 'uintptr_t' to 'uint32_t', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3865,35): warning C4100: 'lpParam': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3987,15): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4076,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4157,17): warning C4459: declaration of 'width' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(75,14): message : see declaration of 'width'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4158,18): warning C4459: declaration of 'height' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(77,14): message : see declaration of 'height'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4159,53): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4159,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4217,54): warning C4459: declaration of 'enemiesSunk' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(2192,39): message : see declaration of 'enemiesSunk'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4226,26): warning C4459: declaration of 'isVisible' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(413,6): message : see declaration of 'isVisible'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4370,70): warning C4456: declaration of 'screenCenter' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4159,13): message : see declaration of 'screenCenter'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4370,67): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4370,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4377,25): warning C4456: declaration of 'x' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4155,9): message : see declaration of 'x'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4378,25): warning C4456: declaration of 'y' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4156,9): message : see declaration of 'y'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4379,29): warning C4456: declaration of 'width' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4157,9): message : see declaration of 'width'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4380,30): warning C4456: declaration of 'height' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4158,9): message : see declaration of 'height'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4381,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4381,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4383,70): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4383,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4383,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4383,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4385,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4389,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4412,13): warning C4456: declaration of 'i' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4220,19): message : see declaration of 'i'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4412,31): warning C4018: '<': signed/unsigned mismatch
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4413,32): warning C4456: declaration of 'entity' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4238,18): message : see declaration of 'entity'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4417,34): warning C4456: declaration of 'isVisible' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4226,14): message : see declaration of 'isVisible'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4418,31): warning C4456: declaration of 'isTeam' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4227,14): message : see declaration of 'isTeam'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4420,39): warning C4456: declaration of 'avatarManager' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4244,18): message : see declaration of 'avatarManager'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4423,32): warning C4456: declaration of 'avatar' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4247,18): message : see declaration of 'avatar'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4426,36): warning C4456: declaration of 'avatarData' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4252,18): message : see declaration of 'avatarData'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4449,40): warning C4456: declaration of 'headScreenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4336,14): message : see declaration of 'headScreenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4454,91): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4468,39): warning C4456: declaration of 'screenCenter' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4370,20): message : see declaration of 'screenCenter'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4468,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4468,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4500,29): warning C4389: '!=': signed/unsigned mismatch
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4518,28): warning C4456: declaration of 'clientRect' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4150,10): message : see declaration of 'clientRect'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4519,31): warning C4456: declaration of 'screenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4151,11): message : see declaration of 'screenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4527,102): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4527,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4527,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4527,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4529,70): warning C4456: declaration of 'screenCenter' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4159,13): message : see declaration of 'screenCenter'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4529,67): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4529,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4542,13): warning C4456: declaration of 'i' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4220,19): message : see declaration of 'i'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4542,31): warning C4018: '<': signed/unsigned mismatch
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4544,32): warning C4456: declaration of 'entity' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4238,18): message : see declaration of 'entity'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4548,34): warning C4456: declaration of 'isVisible' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4226,14): message : see declaration of 'isVisible'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4548,50): warning C4456: declaration of 'isTeam' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4227,14): message : see declaration of 'isTeam'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4549,39): warning C4456: declaration of 'avatarManager' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4244,18): message : see declaration of 'avatarManager'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4549,47): warning C4456: declaration of 'avatar' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4247,18): message : see declaration of 'avatar'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4549,59): warning C4456: declaration of 'avatarData' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4252,18): message : see declaration of 'avatarData'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4579,40): warning C4456: declaration of 'headScreenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4336,14): message : see declaration of 'headScreenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4587,67): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4607,39): warning C4456: declaration of 'screenCenter' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4529,20): message : see declaration of 'screenCenter'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4607,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4607,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4782,28): warning C4456: declaration of 'clientRect' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4150,10): message : see declaration of 'clientRect'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4783,31): warning C4456: declaration of 'screenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4151,11): message : see declaration of 'screenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4795,102): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4795,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4795,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4795,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4796,99): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4796,74): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4796,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4796,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4804,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4807,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4807,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4810,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4813,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4813,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4846,31): warning C4459: declaration of 'frequency' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(55,14): message : see declaration of 'frequency'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4851,17): warning C4456: declaration of 'i' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4220,19): message : see declaration of 'i'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4866,35): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4867,37): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4868,36): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4885,17): warning C4456: declaration of 'i' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4220,19): message : see declaration of 'i'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4894,35): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4895,37): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4896,36): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4927,35): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4928,37): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4929,36): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4946,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4945,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4944,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4966,28): warning C4456: declaration of 'clientRect' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4150,10): message : see declaration of 'clientRect'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4967,31): warning C4456: declaration of 'screenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4151,11): message : see declaration of 'screenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4979,102): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4979,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4979,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4979,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4980,99): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4980,74): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4980,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4980,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4994,36): warning C4459: declaration of 'invisibleColor' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(670,7): message : see declaration of 'invisibleColor'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5069,28): warning C4456: declaration of 'clientRect' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4150,10): message : see declaration of 'clientRect'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5070,31): warning C4456: declaration of 'screenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4151,11): message : see declaration of 'screenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5080,103): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5080,78): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5080,53): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5080,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5102,37): warning C4456: declaration of 'DistancePlayers' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4366,15): message : see declaration of 'DistancePlayers'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5235,28): warning C4456: declaration of 'clientRect' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4150,10): message : see declaration of 'clientRect'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5236,31): warning C4456: declaration of 'screenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4151,11): message : see declaration of 'screenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5246,102): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5246,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5246,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5246,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5274,86): warning C4456: declaration of 'headScreenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4336,14): message : see declaration of 'headScreenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5366,28): warning C4456: declaration of 'clientRect' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4150,10): message : see declaration of 'clientRect'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5367,31): warning C4456: declaration of 'screenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4151,11): message : see declaration of 'screenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5377,102): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5377,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5377,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5377,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5400,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5399,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5398,30): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5435,74): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5456,43): warning C4456: declaration of 'entity' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4238,18): message : see declaration of 'entity'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5459,39): warning C4456: declaration of 'isDead' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4223,14): message : see declaration of 'isDead'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5516,66): warning C4456: declaration of 'screenCenter' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4159,13): message : see declaration of 'screenCenter'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5516,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5516,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5518,17): warning C4456: declaration of 'i' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4220,19): message : see declaration of 'i'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5523,35): warning C4456: declaration of 'isDead' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4223,14): message : see declaration of 'isDead'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5523,51): warning C4456: declaration of 'isTeam' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4227,14): message : see declaration of 'isTeam'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5526,43): warning C4456: declaration of 'avatarManager' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4244,18): message : see declaration of 'avatarManager'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5526,51): warning C4456: declaration of 'avatar' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4247,18): message : see declaration of 'avatar'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5526,63): warning C4456: declaration of 'avatarData' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4252,18): message : see declaration of 'avatarData'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5533,38): warning C4456: declaration of 'isKnocked' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4312,14): message : see declaration of 'isKnocked'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5534,43): warning C4456: declaration of 'shadowBase' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4313,18): message : see declaration of 'shadowBase'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5577,59): warning C4459: declaration of 'matrix' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(42,6): message : see declaration of 'matrix'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5604,39): warning C4456: declaration of 'entity' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4238,18): message : see declaration of 'entity'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5608,59): warning C4459: declaration of 'matrix' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(42,6): message : see declaration of 'matrix'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5640,69): warning C4244: 'argument': conversion from 'int' to 'const float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5640,96): warning C4244: 'argument': conversion from 'int' to 'const float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5642,39): warning C4456: declaration of 'entity' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4238,18): message : see declaration of 'entity'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5645,35): warning C4456: declaration of 'isDead' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4223,14): message : see declaration of 'isDead'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5669,53): warning C4456: declaration of 'enemyRootBonePtr' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5648,30): message : see declaration of 'enemyRootBonePtr'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5705,35): warning C4456: declaration of 'entity' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4238,18): message : see declaration of 'entity'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5710,31): warning C4456: declaration of 'isDead' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4223,14): message : see declaration of 'isDead'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5713,34): warning C4456: declaration of 'isKnocked' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4312,14): message : see declaration of 'isKnocked'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5714,36): warning C4456: declaration of 'shadowBase' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4313,18): message : see declaration of 'shadowBase'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5755,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5848,37): warning C4456: declaration of 'followCamera' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4194,14): message : see declaration of 'followCamera'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5851,74): warning C4244: 'argument': conversion from 'int' to 'const T', possible loss of data
+          with
+          [
+              T=float
+          ]
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6018,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6034,28): warning C4456: declaration of 'clientRect' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4150,10): message : see declaration of 'clientRect'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6035,31): warning C4456: declaration of 'screenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4151,11): message : see declaration of 'screenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6047,102): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6047,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6047,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6047,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6048,99): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6048,74): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6048,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6048,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6110,121): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6110,118): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6124,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6153,119): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6153,116): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6240,27): warning C4018: '<': signed/unsigned mismatch
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6245,30): warning C4459: declaration of 'isVisible' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(413,6): message : see declaration of 'isVisible'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6301,32): warning C4459: declaration of 'radarSiceSpace' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(702,7): message : see declaration of 'radarSiceSpace'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6302,33): warning C4459: declaration of 'radarRangeSpace' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(703,7): message : see declaration of 'radarRangeSpace'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6313,24): warning C4456: declaration of 'clientRect' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4150,10): message : see declaration of 'clientRect'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6314,27): warning C4456: declaration of 'screenPos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4151,11): message : see declaration of 'screenPos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6320,17): warning C4456: declaration of 'x' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4155,9): message : see declaration of 'x'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6321,17): warning C4456: declaration of 'y' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4156,9): message : see declaration of 'y'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6323,24): warning C4459: declaration of 'radarX' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(700,7): message : see declaration of 'radarX'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6324,24): warning C4459: declaration of 'radarY' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(701,7): message : see declaration of 'radarY'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6331,32): warning C4459: declaration of 'crosshairColor' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(676,8): message : see declaration of 'crosshairColor'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6348,27): warning C4018: '<': signed/unsigned mismatch
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6352,30): warning C4459: declaration of 'isVisible' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\FuncionesVynx.h(413,6): message : see declaration of 'isVisible'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4250,58): warning C4390: ';': empty controlled statement found; is this the intent?
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4218,9): warning C4189: 'Enemigos': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4366,15): warning C4189: 'DistancePlayers': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4234,15): warning C4189: 'rectHeight': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4364,15): warning C4189: 'dy': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4228,13): warning C4189: 'ESPHealthInt': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4224,14): warning C4189: 'IsKnown': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4231,13): warning C4189: 'enemyId': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4233,15): warning C4189: 'rectWidth': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4230,13): warning C4189: 'ESPMushromInt': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4229,13): warning C4189: 'ESPShieldInt': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4363,15): warning C4189: 'dx': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4371,19): warning C4101: 'middlePos': unreferenced local variable
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5428,19): warning C4189: 'scaleFactor': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5756,43): warning C4189: 'targetHeight': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(6305,15): warning C4189: 'radarRange': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(241,56): warning C4244: 'argument': conversion from 'int' to 'BYTE', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(261,26): warning C4459: declaration of 'hwnd' hides global declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(101,6): message : see declaration of 'hwnd'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(675,41): warning C4456: declaration of 'style' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(659,29): message : see declaration of 'style'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(687,143): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(772,50): warning C4456: declaration of 'pos' hides previous local declaration
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(677,35): message : see declaration of 'pos'
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(212,10): warning C4189: 'show_demo_window': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(213,10): warning C4189: 'show_another_window': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(470,29): warning C4189: 'style': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(556,27): warning C4189: 'window_width': local variable is initialized but not referenced
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(1451,85): warning C4100: 'hMod': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(1451,65): warning C4100: 'lpReserved': unreferenced formal parameter
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(3062,16): warning C4505: 'Normalize': unreferenced function with internal linkage has been removed
+  Texture.cpp
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\Texture.cpp(12,32): warning C4244: '=': conversion from 'const float' to 'unsigned char', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\Texture.cpp(13,36): warning C4244: '=': conversion from 'const float' to 'unsigned char', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\Texture.cpp(14,36): warning C4244: '=': conversion from 'const float' to 'unsigned char', possible loss of data
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\Texture.cpp(15,36): warning C4244: '=': conversion from 'const float' to 'unsigned char', possible loss of data
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(4521): warning C4700: uninitialized local variable 'clientRect' used
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5336): warning C4701: potentially uninitialized local variable 'textX' used
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Esp\EspGame.h(5336): warning C4701: potentially uninitialized local variable 'textY' used
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\MenuChams\ChamsHx.h(2924): warning C4706: assignment within conditional expression
+C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\main.cpp(276): warning C4700: uninitialized local variable 'hwnd' used
+  All 5901 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+freetype.lib(autofit.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(autofit.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(ftbase.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(ftbase.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(ftbitmap.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(ftbitmap.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(ftinit.obj) : warning LNK4099: PDB '' was not found with 'freetype.lib(ftinit.obj)' or at ''; linking object as if no debug info
+freetype.lib(ftsynth.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(ftsynth.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(bdf.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(bdf.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(cff.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(cff.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(type1cid.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(type1cid.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(ftgzip.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(ftgzip.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(ftlzw.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(ftlzw.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(pcf.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(pcf.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(pfr.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(pfr.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(psaux.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(psaux.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(pshinter.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(pshinter.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(psmodule.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(psmodule.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(raster.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(raster.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(sfnt.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(sfnt.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(smooth.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(smooth.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(sdf.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(sdf.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(svg.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(svg.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(truetype.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(truetype.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(type1.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(type1.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(type42.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(type42.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(winfnt.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(winfnt.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(ftdebug.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(ftdebug.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+freetype.lib(ftsystem.obj) : warning LNK4099: PDB 'freetype.pdb' was not found with 'freetype.lib(ftsystem.obj)' or at 'C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\freetype.pdb'; linking object as if no debug info
+  example_win32_directx11.vcxproj -> C:\Users\--\Desktop\Corp Oddyssea\examples\example_win32_directx11\Release\Corp-Oddyssea.exe
+  "pwsh.exe" no se reconoce como un comando interno o externo,
+  programa o archivo por lotes ejecutable.

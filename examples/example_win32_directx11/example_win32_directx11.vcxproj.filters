@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="imgui">
+      <UniqueIdentifier>{0587d7a3-f2ce-4d56-b84f-a0005d3bfce6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources">
+      <UniqueIdentifier>{08e36723-ce4f-4cff-9662-c40801cf1acf}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\imconfig.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui_internal.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\backends\imgui_impl_win32.h">
+      <Filter>sources</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\backends\imgui_impl_dx11.h">
+      <Filter>sources</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui_edited.hpp">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui_freetype.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui_settings.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="font.h">
+      <Filter>sources</Filter>
+    </ClInclude>
+    <ClInclude Include="textures.h">
+      <Filter>sources</Filter>
+    </ClInclude>
+    <ClInclude Include="FuncionesVynx.h" />
+    <ClInclude Include="MenuChams\Camisa.hpp" />
+    <ClInclude Include="MenuChams\ChamsHx.h" />
+    <ClInclude Include="MenuChams\stb_imageR.h" />
+    <ClInclude Include="MenuChams\Texture.h" />
+    <ClInclude Include="MenuChams\Vectors.h" />
+    <ClInclude Include="DiscordRpc.h" />
+    <ClInclude Include="FakeLag\AimLag.h" />
+    <ClInclude Include="FakeLag\FakeLag.h" />
+    <ClInclude Include="FakeLag\GhostLag.h" />
+    <ClInclude Include="FakeLag\windivert.h" />
+    <ClInclude Include="WinDivert\DivertWin.h" />
+    <ClInclude Include="WinDivert\WinDivert.h" />
+    <ClInclude Include="Auth\auth.hpp" />
+    <ClInclude Include="Auth\Encrypter.h" />
+    <ClInclude Include="KeyauthApp.h" />
+    <ClInclude Include="Discord\src\rapidjson\error\en.h" />
+    <ClInclude Include="Discord\src\rapidjson\error\error.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\biginteger.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\clzll.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\diyfp.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\dtoa.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\ieee754.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\itoa.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\meta.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\pow10.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\regex.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\stack.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\strfunc.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\strtod.h" />
+    <ClInclude Include="Discord\src\rapidjson\internal\swap.h" />
+    <ClInclude Include="Discord\src\rapidjson\msinttypes\inttypes.h" />
+    <ClInclude Include="Discord\src\rapidjson\msinttypes\stdint.h" />
+    <ClInclude Include="Discord\src\rapidjson\allocators.h" />
+    <ClInclude Include="Discord\src\rapidjson\cursorstreamwrapper.h" />
+    <ClInclude Include="Discord\src\rapidjson\document.h" />
+    <ClInclude Include="Discord\src\rapidjson\encodedstream.h" />
+    <ClInclude Include="Discord\src\rapidjson\encodings.h" />
+    <ClInclude Include="Discord\src\rapidjson\filereadstream.h" />
+    <ClInclude Include="Discord\src\rapidjson\filewritestream.h" />
+    <ClInclude Include="Discord\src\rapidjson\fwd.h" />
+    <ClInclude Include="Discord\src\rapidjson\istreamwrapper.h" />
+    <ClInclude Include="Discord\src\rapidjson\memorybuffer.h" />
+    <ClInclude Include="Discord\src\rapidjson\memorystream.h" />
+    <ClInclude Include="Discord\src\rapidjson\ostreamwrapper.h" />
+    <ClInclude Include="Discord\src\rapidjson\pointer.h" />
+    <ClInclude Include="Discord\src\rapidjson\prettywriter.h" />
+    <ClInclude Include="Discord\src\rapidjson\rapidjson.h" />
+    <ClInclude Include="Discord\src\rapidjson\reader.h" />
+    <ClInclude Include="Discord\src\rapidjson\schema.h" />
+    <ClInclude Include="Discord\src\rapidjson\stream.h" />
+    <ClInclude Include="Discord\src\rapidjson\stringbuffer.h" />
+    <ClInclude Include="Discord\src\rapidjson\writer.h" />
+    <ClInclude Include="Discord\src\backoff.h" />
+    <ClInclude Include="Discord\src\connection.h" />
+    <ClInclude Include="Discord\src\discord_register.h" />
+    <ClInclude Include="Discord\src\discord_rpc.h" />
+    <ClInclude Include="Discord\src\msg_queue.h" />
+    <ClInclude Include="Discord\src\rpc_connection.h" />
+    <ClInclude Include="Discord\src\serialization.h" />
+    <ClInclude Include="FreeFiresIcon.h" />
+    <ClInclude Include="Esp\EspGame.h" />
+    <ClInclude Include="Esp\HD-Player.h" />
+    <ClInclude Include="Esp\Weapons.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\imgui.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_draw.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_widgets.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\backends\imgui_impl_win32.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\backends\imgui_impl_dx11.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_tables.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_edited.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_freetype.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuChams\Texture.cpp" />
+    <ClCompile Include="Discord\src\connection_win.cpp" />
+    <ClCompile Include="Discord\src\discord_register_win.cpp" />
+    <ClCompile Include="Discord\src\discord_rpc.cpp" />
+    <ClCompile Include="Discord\src\rpc_connection.cpp" />
+    <ClCompile Include="Discord\src\serialization.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\misc\debuggers\imgui.natvis">
+      <Filter>imgui</Filter>
+    </None>
+    <None Include="..\..\misc\debuggers\imgui.natstepfilter">
+      <Filter>imgui</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\..\freetype\win64\freetype.lib">
+      <Filter>imgui</Filter>
+    </Library>
+    <Library Include="Auth\library_x64.lib" />
+    <Library Include="Auth\libcurl.lib" />
+    <Library Include="WinDivert\WinDivert.lib" />
+  </ItemGroup>
+</Project>
